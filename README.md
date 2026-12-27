@@ -1,7 +1,19 @@
-# Moj pierwszy projekt
+# Kalkulator
 
-Projekt utworzony podczas laboratorium z systemu kontroli wersji Git.
+Projekt wykonany podczas laboratorium Git i GitHub.
 
-## Dodawanie
+## Funkcjonalnosc
 
-Galaz obliczenia przedstawia operacje dodawania
+Program demonstracyjny wyswietla komunikaty dotyczace
+dodwania i odejmowania.
+
+## Wymagania
+
+- Python3
+
+## Urochomienie
+
+```bash
+python3 main.py
+```
+
