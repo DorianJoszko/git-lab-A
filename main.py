@@ -1,2 +1,4 @@
 print("Dodawanie")
+print("Odejmowanie")
+
 
